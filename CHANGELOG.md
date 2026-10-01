@@ -28,6 +28,10 @@
 
 - No method changes. Comments became more detailed.
 
+## 2026-10-01
+
+- Sessions now take ~30 minutes, including logging and comments.
+
 ## Planned
 
 - Continue unchanged for one more week, then add pinyin minimal-pair training.
